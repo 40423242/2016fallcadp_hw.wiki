@@ -6,7 +6,13 @@ Git commit -m "123"
 
 Git push origin gh-pages
 
-W4 這禮拜分組
+W1 創2016fallcadp_hw
+
+再創一個40423242.github.io
+
+W4 分組
+
+proxy設定 
 
 
 W8 http://pygroup-ag100.rhcloud.com 11/15 24:00前評分
