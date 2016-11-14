@@ -6,7 +6,8 @@ Git commit -m "123"
 
 Git push origin gh-pages
 
-W4 分組
+W4 這禮拜分組
+
 
 W8 http://pygroup-ag100.rhcloud.com 11/15 24:00前評分
 
