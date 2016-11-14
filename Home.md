@@ -1,17 +1,13 @@
-git clone
+Git clone
 
-git checkout gh-pages
+Git add -A
 
-git add -A
+Git commit -m "123"
 
-git commit -m "更新版本名稱"
+Git push origin gh-pages
 
-git config --global user.email"404...."
+W4 分組
 
-git config --global user.name"404...."
+W8 http://pygroup-ag100.rhcloud.com 11/15 24:00前評分
 
-git push origin gh-pages
-
-
-http://pygroup-ag100.rhcloud.com 評分
-11/15 24:00前
+台灣三住:http://tw.misumi-ec.com/
