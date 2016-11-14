@@ -16,7 +16,7 @@ W1 創2016fallcadp_hw
 
 W4 分組
 
-proxy設定 
+proxy設定 proxy.mde.tw 通訊阜:3128
 
 
 W8 http://pygroup-ag100.rhcloud.com 11/15 24:00前評分
